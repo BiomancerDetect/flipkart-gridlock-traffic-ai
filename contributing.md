@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/KWGH96GPYcVJ7xJQz">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-004D40?style=for-the-badge&logo=google&labelColor=1A1A1A&color=26A69A" alt="Open the Guide" />
   </a>
 </div>
@@ -193,7 +193,7 @@ Render SUMO-GUI.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/KWGH96GPYcVJ7xJQz">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-004D40?style=for-the-badge&logo=google&labelColor=1A1A1A&color=26A69A" alt="Start the Guide" />
   </a>
 </div>
@@ -314,7 +314,7 @@ Yes — grid guide scales.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/KWGH96GPYcVJ7xJQz">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-004D40?style=for-the-badge&logo=google&labelColor=1A1A1A&color=26A69A" alt="Open the Guide" />
   </a>
 </div>
